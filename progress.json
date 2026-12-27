@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:28:22.217Z",
+  "generated_at": "2026-12-27T14:53:11.740Z",
   "items": {
     "problem:159": {
       "kind": "problem",
@@ -91,6 +91,19 @@
       "last_pushed_at": "2026-12-27T14:28:21.653Z",
       "language": "python",
       "lines": 21
+    },
+    "problem:99": {
+      "kind": "problem",
+      "id": "99",
+      "title": "Implement the Softplus Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/99",
+      "path": "problems/0099-implement-the-softplus-activation-function",
+      "first_solved_at": "2026-12-27T14:53:11.210Z",
+      "last_pushed_at": "2026-12-27T14:53:11.210Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
