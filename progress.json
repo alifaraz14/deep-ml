@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:08:11.526Z",
+  "generated_at": "2026-12-27T18:13:38.269Z",
   "items": {
     "problem:159": {
       "kind": "problem",
@@ -130,6 +130,19 @@
       "last_pushed_at": "2026-12-27T15:08:11.033Z",
       "language": "python",
       "lines": 17
+    },
+    "problem:103": {
+      "kind": "problem",
+      "id": "103",
+      "title": "Implement the SELU Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/103",
+      "path": "problems/0103-implement-the-selu-activation-function",
+      "first_solved_at": "2026-12-27T18:13:35.638Z",
+      "last_pushed_at": "2026-12-27T18:13:35.638Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
