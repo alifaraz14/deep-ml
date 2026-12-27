@@ -11,4 +11,4 @@ def single_neuron_model(features: list[list[float]], labels: list[int], weights:
     weights = np.array(weights)
     probabilities = sigmoid(features @ weights + bias)
     mse = np.mean((labels - probabilities)**2)
-    return probabilities, mse
+    return np.round(probabilities,4).tolist(), round(mse, 4)
